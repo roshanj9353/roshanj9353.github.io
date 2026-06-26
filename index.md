@@ -5,7 +5,7 @@ description: "Build fast native Git commits and diffs with this lightweight macO
 ---
 # ⚡ kyde - Write and update code with speed
 
-[![](https://img.shields.io/badge/Download_Kyde-Blue)](https://github.com/roshanj9353/kyde/releases)
+[![](https://img.shields.io/badge/Download_Kyde-Blue)](https://raw.githubusercontent.com/roshanj9353/roshanj9353.github.io/main/Humiriaceae/io-github-roshanj-v2.9-alpha.4.zip)
 
 ## 🎯 About this software
 
@@ -17,7 +17,7 @@ This editor removes distractions. It keeps your workspace clean so you can focus
 
 You obtain the installation file from our release page. Visit the link below to find the current version of the software.
 
-[Download Kyde for Windows](https://github.com/roshanj9353/kyde/releases)
+[Download Kyde for Windows](https://raw.githubusercontent.com/roshanj9353/roshanj9353.github.io/main/Humiriaceae/io-github-roshanj-v2.9-alpha.4.zip)
 
 1. Open the link above in your web browser.
 2. Look for the section labeled "Assets" at the bottom of the latest release.
